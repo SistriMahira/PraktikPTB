@@ -14,7 +14,12 @@ val Typography = Typography(
         fontSize = 16.sp,
         lineHeight = 24.sp,
         letterSpacing = 0.5.sp
+<<<<<<< HEAD
     ),
+=======
+    )
+    /* Other default text styles to override
+>>>>>>> 101c03bced65e9a9ea46f596242ac64c9f1cad4e
     titleLarge = TextStyle(
         fontFamily = FontFamily.Default,
         fontWeight = FontWeight.Normal,
@@ -29,4 +34,8 @@ val Typography = Typography(
         lineHeight = 16.sp,
         letterSpacing = 0.5.sp
     )
+<<<<<<< HEAD
+=======
+    */
+>>>>>>> 101c03bced65e9a9ea46f596242ac64c9f1cad4e
 )

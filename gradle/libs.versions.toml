@@ -8,8 +8,11 @@ espressoCore = "3.7.0"
 lifecycleRuntimeKtx = "2.9.3"
 activityCompose = "1.11.0"
 composeBom = "2024.09.00"
+<<<<<<< HEAD
 engageCore = "1.5.9"
 animationAndroid = "1.7.0"
+=======
+>>>>>>> 101c03bced65e9a9ea46f596242ac64c9f1cad4e
 
 [libraries]
 androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
@@ -26,8 +29,11 @@ androidx-compose-ui-tooling-preview = { group = "androidx.compose.ui", name = "u
 androidx-compose-ui-test-manifest = { group = "androidx.compose.ui", name = "ui-test-manifest" }
 androidx-compose-ui-test-junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4" }
 androidx-compose-material3 = { group = "androidx.compose.material3", name = "material3" }
+<<<<<<< HEAD
 engage-core = { group = "com.google.android.engage", name = "engage-core", version.ref = "engageCore" }
 androidx-compose-animation-android = { group = "androidx.compose.animation", name = "animation-android", version.ref = "animationAndroid" }
+=======
+>>>>>>> 101c03bced65e9a9ea46f596242ac64c9f1cad4e
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
